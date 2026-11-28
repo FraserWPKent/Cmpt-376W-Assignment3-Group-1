@@ -1,6 +1,6 @@
 # Installation and Tutorial
 
-The tutorial runs the script using `python`. Other operating systems may use `python3` or `py`. Please check the Python launcher installed on your system before running any command. 
+The tutorial runs the script using `python`. Other operating systems may use `python3` or `py`. Please check the Python launcher installed on your system before proceeding. 
 
 ## Requirements
 
@@ -10,35 +10,9 @@ Pip or other third-party dependencies are not required.
 
 ## Installation
 
-Download the repository as a ZIP file and extract.
+Download the repository as a ZIP file and extract. 
 
-## Usage
-
-Open the command-line in the repository root, the same location as `LogLens.py`. Run using `python`, `python3`, or `py` depending on your operating system.
-
-The `--file` argument is required and expects a path to a CSV log file. Ensure that CSV column headers are named exacly as `timestamp`, `level`, and `message` or the script will fail.
-
-The `--level` argument is optional and counts every record if omitted. Accepted log levels are `INFO`, `WARN`, and `ERROR`.
-
-Sample input with `--level` argument:
-```bash
-python loglens.py --file data/sample_logs.csv --level ERROR
-```
-Expected output:
-```bash
-Records matching ERROR: 2
-```
-
-Sample input without `--level` argument:
-```bash
-python loglens.py --file data/sample_logs.csv
-```
-Expected output:
-```bash
-Records matching ALL: 6
-```
-
-To view all valid command-line options, run:
+To verify the installation, open the command-line in the repository root, the same location as `LogLens.py`, and run:
 ```bash
 python loglens.py --help
 ```
