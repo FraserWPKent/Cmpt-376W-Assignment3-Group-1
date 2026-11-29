@@ -18,7 +18,7 @@ Once downloaded and extracted, move the repository into your desired location.
 ## Input format
 The given log file must be a **CSV** file type. 
 
-The given log file must contain three columns: `timestamp`, `level`, and `message`.
+The given log file must contain these three columns: `timestamp`, `level`, and `message`.
 -  `timestamp`: Stores the time the record described in the log.
 -  `level`: Stores the log level of the record.
 -  `message`: Stores a description of the record.
