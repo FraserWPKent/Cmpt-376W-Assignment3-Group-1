@@ -1,6 +1,6 @@
-# Installation and Tutorial
+# Installation
 
-The tutorial runs the script using `python`. Other operating systems may use `python3` or `py`. Please check the Python launcher installed on your system before proceeding. 
+The installation guide runs the script using `python`. Other operating systems may use `python3` or `py`. Please check the Python launcher installed on your system before proceeding. 
 
 ## Requirements
 
