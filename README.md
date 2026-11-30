@@ -15,6 +15,8 @@ To install, clone this repository or download its files onto your machine.
 
 Once downloaded and extracted, move the repository into your desired location.
 
+For more in depth instructions see [INSTALL.md](docs/INSTALL.md)
+
 ## Input format
 The given log file must be a **CSV** file type. 
 
@@ -46,7 +48,7 @@ A full list of command line arguments can be found by running:
 
 If you encounter an error when attempting to run the loglens tool please execute `python loglense.py --help` and check that all your arguments are correct.
 
-If you are experiencing a different issue or that previous step failed to fix your issue please see the [INSTALL](docs/INSTALL.md) file to ensure your installation was correct.
+If the issue was not related to your command arguments see [INSTALL.md](docs/INSTALL.md) to ensure your installation was correct.
 
-If you are still unable to fix the issue please create a issue on the original [LogLens repository](https://github.com/FraserWPKent/Cmpt-376W-Assignment3-Group-1/tree/main) so that a member of the team can help you directly. 
+If the issue still persists create an issue on the original [LogLens repository](https://github.com/FraserWPKent/Cmpt-376W-Assignment3-Group-1/tree/main) so that a member of the team can help you directly. 
   - When creating your GitHub issue please sanitize or remove any any sensitive log data. GitHub issues are public and can be seen by anyone 
