@@ -29,20 +29,41 @@ Ensure you note down the path between the root of the LogLens repository and the
 
 ## Using the program
 
-Once installed please open your terminal and navigate to the root of the LogLens repository.
-  - You should be on the same level as the loglens.py file
+Once installed please open your terminal and navigate to the root of the LogLens repository. You should be on the same level as the loglens.py file.
 
-**Note**: Depending on your python installation instances of `python` may need to be replaced with `python3`, or `py`
+**Note**: Depending on your python installation, instances of `python` may need to be replaced with `python3`, or `py`.
 
 From the repository root LogLens can be run with the command: 
-  - `python loglens.py --file (log file path) --level (log level)`
-      - Replace `(log file path)` with the relative path from the LogLens repository root to your target log file
-          - The `--file` option and `(log file path)` are required.
-      - Replace `(log level)` with either `INFO`, `WARN`, or `ERROR`
-          - If you want to count all records omit `--level` and `(log level)`
+
+```bash
+python loglens.py --file (log file path) --level (log level)
+```
+Replace `(log file path)` with the relative path from the LogLens repository root to your target log file. The `--file` option and `(log file path)` are required.
+
+Replace `(log level)` with either `INFO`, `WARN`, or `ERROR`. If you want to count all records omit `--level` and `(log level)`.
+
+Sample input with `--level` argument:
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+Expected output:
+```bash
+Records matching ERROR: 2
+```
+
+Sample input without `--level` argument:
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+Expected output:
+```bash
+Records matching ALL: 6
+```
 
 A full list of command line arguments can be found by running: 
-  - `python loglens.py --help`
+```bash
+python loglens.py --help
+```
 
 ## Questions
 
@@ -51,4 +72,5 @@ If you encounter an error when attempting to run the loglens tool please execute
 If the issue was not related to your command arguments see [INSTALL.md](docs/INSTALL.md) to ensure your installation was correct.
 
 If the issue still persists create an issue on the original [LogLens repository](https://github.com/FraserWPKent/Cmpt-376W-Assignment3-Group-1/tree/main) so that a member of the team can help you directly. 
-  - When creating your GitHub issue please sanitize or remove any any sensitive log data. GitHub issues are public and can be seen by anyone 
+
+When creating your GitHub issue please sanitize or remove any any sensitive log data. GitHub issues are public and can be seen by anyone.
