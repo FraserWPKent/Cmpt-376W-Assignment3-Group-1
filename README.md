@@ -17,7 +17,7 @@ Once downloaded and extracted, move the repository into your desired location.
 
 For more in depth instructions see [INSTALL.md](docs/INSTALL.md)
 
-## Input format
+## Input Format
 The given log file must be a **CSV** file type. 
 
 The given log file must contain these three columns: `timestamp`, `level`, and `message`.
@@ -27,7 +27,7 @@ The given log file must contain these three columns: `timestamp`, `level`, and `
 
 Ensure you note down the path between the root of the LogLens repository and the files you want to analyze as it will be required when running the tool.
 
-## Using the program
+## Usage
 
 Once installed please open your terminal and navigate to the root of the LogLens repository. You should be on the same level as the loglens.py file.
 
@@ -65,7 +65,7 @@ A full list of command line arguments can be found by running:
 python loglens.py --help
 ```
 
-## Questions
+## Problems and Fixes
 
 If you encounter an error when attempting to run the loglens tool please execute `python loglense.py --help` and check that all your arguments are correct.
 
